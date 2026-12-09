@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="google-site-verification" content="64HwCtoIaGlxEZmCWLqpm9ar32eCGv4QzORq8Qm5pjg" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-kGKDkP4uC8relycoqxKRFSIllGzR2NvaVLJWxPaouFA=' 'sha256-oC3oaA8F70HbAyr5tmcwwru46Fq4isOXGa0oPOrvRFw='; style-src-elem 'sha256-ZJ7zLx7nsczfqcELjkaY0WfPauIDalYYQiI+XpgYCOY=' https://fonts.googleapis.com; style-src-attr 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://drive.google.com https://*.googleusercontent.com; connect-src 'none'; frame-src 'none'; object-src 'none'; media-src 'none'; manifest-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-kGKDkP4uC8relycoqxKRFSIllGzR2NvaVLJWxPaouFA=' 'sha256-hV8ZyPzssNJkRZ2k5EHjEXTvTt+2FrWXwVBh5CcLs/g='; style-src-elem 'sha256-ZJ7zLx7nsczfqcELjkaY0WfPauIDalYYQiI+XpgYCOY=' https://fonts.googleapis.com; style-src-attr 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://drive.google.com https://*.googleusercontent.com https://bgtax.web.id https://sobite.web.id; connect-src 'none'; frame-src 'none'; object-src 'none'; media-src 'none'; manifest-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <script>
 (function () {
@@ -1686,9 +1686,9 @@
       <div class="container">
         <div class="section-header reveal">
           <span class="section-badge" data-i18n="portfolio.badge">PORTOFOLIO & KARYA</span>
-          <h2 class="section-title" data-i18n="portfolio.title">Proyek & Konsep Demonstrasi</h2>
+          <h2 class="section-title" data-i18n="portfolio.title">Proyek Nyata</h2>
           <p class="section-subtitle" data-i18n="portfolio.subtitle">
-            Menampilkan konsep proyek demonstrasi dan dokumentasi kerja yang terintegrasi dengan Google Drive.
+            Situs bisnis yang sudah berjalan dan bisa dikunjungi langsung.
           </p>
         </div>
 
@@ -2013,54 +2013,37 @@
       projects: [
         {
           id: "proj-1",
-          isDemoConcept: true,
+          isDemoConcept: false,
           category: "web",
-          categoryLabel_id: "Web Development",
-          categoryLabel_en: "Web Development",
-          title_id: "Business Profile Website",
-          title_en: "Business Profile Website",
-          image: "https://drive.google.com/file/d/1ZSuKD0qxlUXIN0ZGzhxNw4Jjlf_ZS1HB/view?usp=drive_link",
-          description_id: "Konsep website profil bisnis modern dengan informasi perusahaan, layanan, dan formulir kontak.",
-          description_en: "Modern business profile website concept featuring company information, services showcase, and interactive contact form.",
-          tools: ["HTML5", "CSS3", "JavaScript", "Responsive UI", "SEO Structure"],
-          demoUrl: "",
+          categoryLabel_id: "Website Bisnis · Pajak & Akuntansi",
+          categoryLabel_en: "Business Website · Tax & Accounting",
+          title_id: "BG Tax Consulting",
+          title_en: "BG Tax Consulting",
+          image: "https://bgtax.web.id/og-image.png",
+          description_id: "Website jasa konsultan pajak dan akuntansi di Bekasi dan Cibitung. Memuat layanan perpajakan dan akuntansi, alur kerja empat langkah, profil tim, paket layanan, FAQ, dan konsultasi langsung lewat WhatsApp.",
+          description_en: "Website for a tax consulting and accounting firm in Bekasi and Cibitung, with service pages, a four-step workflow, team profiles, service packages, an FAQ, and direct WhatsApp consultation.",
+          tools: ["Business Website", "On-page SEO", "WhatsApp Integration", "Google Maps", "Google Search Console"],
+          demoUrl: "https://bgtax.web.id/",
           docUrl: "",
           pdfUrl: "",
-          videoUrl: "https://drive.google.com/file/d/1PgA-CtW_B__bGQ9ie5weVut5ma1-fce8/view?usp=drive_link"
+          videoUrl: ""
         },
         {
           id: "proj-2",
-          isDemoConcept: true,
-          category: "accounting",
-          categoryLabel_id: "Accounting",
-          categoryLabel_en: "Accounting",
-          title_id: "Accounting Dashboard",
-          title_en: "Accounting Dashboard",
-          image: "https://drive.google.com/file/d/1L6QV__xnDno_SspTo9nG4_JEqT47vw08/view?usp=drive_link",
-          description_id: "Konsep dashboard pencatatan transaksi dan ringkasan keuangan menggunakan data simulasi.",
-          description_en: "Transaction recording and financial summary dashboard concept built using structured simulation data.",
-          tools: ["Microsoft Excel", "Google Sheets", "Coretax", "Financial Reporting", "Data Analysis"],
-          demoUrl: "",
+          isDemoConcept: false,
+          category: "web",
+          categoryLabel_id: "Website Merek · Kuliner",
+          categoryLabel_en: "Brand Website · Food",
+          title_id: "SoBite Snack",
+          title_en: "SoBite Snack",
+          image: "https://sobite.web.id/img/toko.png",
+          description_id: "Website merek camilan toples premium: cerita pendiri, katalog produk, cara pesan, dan FAQ, dengan tombol yang mengarahkan pembeli ke toko marketplace.",
+          description_en: "Website for a premium jar-snack brand: founders' story, product catalog, how to order, and an FAQ, with buttons that send buyers to the marketplace stores.",
+          tools: ["Brand Website", "Marketplace Integration", "WhatsApp Integration", "Content & Branding", "Google Search Console"],
+          demoUrl: "https://sobite.web.id/",
           docUrl: "",
           pdfUrl: "",
-          videoUrl: "https://drive.google.com/file/d/1iDMiV28ZKfRHHJhhadaTPSVEl9929rkj/view?usp=drive_link"
-        },
-        {
-          id: "proj-3",
-          isDemoConcept: true,
-          category: "marketing",
-          categoryLabel_id: "Digital Marketing",
-          categoryLabel_en: "Digital Marketing",
-          title_id: "Digital Marketing Analytics Dashboard",
-          title_en: "Digital Marketing Analytics Dashboard",
-          image: "https://drive.google.com/file/d/1LYcW6wibGo5iwBoxuGzQ7B6ADk19w1Sb/view?usp=drive_link",
-          description_id: "Konsep dashboard analisis performa pemasaran digital menggunakan data simulasi.",
-          description_en: "Digital marketing performance analytics dashboard concept utilizing campaign simulation metrics.",
-          tools: ["Google Search Console", "Google Ads", "SEO Analysis", "Spreadsheet", "Performance Metrics"],
-          demoUrl: "",
-          docUrl: "",
-          pdfUrl: "",
-          videoUrl: "https://drive.google.com/file/d/1yJp8t6UglgYRL3v2xk5YCXdKyhxW6ux1/view?usp=drive_link"
+          videoUrl: ""
         }
       ]
     };
@@ -2355,11 +2338,12 @@
         },
         portfolio: {
           badge: "PORTOFOLIO & KARYA",
-          title: "Proyek & Konsep Demonstrasi",
-          subtitle: "Menampilkan konsep proyek demonstrasi dan dokumentasi kerja yang terintegrasi dengan Google Drive.",
+          title: "Proyek Nyata",
+          subtitle: "Situs bisnis yang sudah berjalan dan bisa dikunjungi langsung.",
           demoLabel: "PROYEK DEMONSTRASI",
+          liveLabel: "SITUS AKTIF",
           btnDetail: "Detail & Perbesar",
-          btnDemo: "Lihat Demo Website",
+          btnDemo: "Kunjungi Situs",
           btnDoc: "Lihat Dokumentasi",
           btnPdf: "Buka PDF",
           btnVideo: "Tonton Demo Video",
@@ -2641,11 +2625,12 @@
         },
         portfolio: {
           badge: "PORTFOLIO & WORKS",
-          title: "Projects & Demonstration Concepts",
-          subtitle: "Showcasing demonstration project concepts and documentation integrated with Google Drive.",
+          title: "Real Projects",
+          subtitle: "Business websites that are live and can be visited directly.",
           demoLabel: "DEMO CONCEPT",
+          liveLabel: "LIVE SITE",
           btnDetail: "Details & Zoom",
-          btnDemo: "View Live Demo",
+          btnDemo: "Visit Website",
           btnDoc: "View Documentation",
           btnPdf: "Open PDF",
           btnVideo: "Watch Video Demo",
@@ -2877,6 +2862,12 @@
       const filterBar = document.getElementById("portfolio-filters");
       const filters = I18N_DATA[currentLang].portfolio.filters;
 
+      if (SITE_CONFIG.projects.length <= 3) {
+        filterBar.innerHTML = "";
+        filterBar.style.display = "none";
+        return;
+      }
+
       filterBar.innerHTML = filters.map(f => `
         <button type="button" class="filter-btn ${activePortfolioFilter === f.key ? 'active' : ''}" data-filter="${escapeHtml(f.key)}">
           ${escapeHtml(f.label)}
@@ -2927,14 +2918,14 @@
         if (!isPlaceholderLink(proj.videoUrl)) {
           actionButtons.push(`<a href="${safeHref(proj.videoUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">${escapeHtml(t.btnVideo)}</a>`);
         }
-        if (!isPlaceholderLink(proj.image) && isPlaceholderLink(proj.demoUrl) && isPlaceholderLink(proj.docUrl)) {
+        if (!isPlaceholderLink(proj.image) && extractGoogleDriveFileId(proj.image) && isPlaceholderLink(proj.demoUrl) && isPlaceholderLink(proj.docUrl)) {
           actionButtons.push(`<a href="${safeHref(proj.image)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">${escapeHtml(t.btnVisual)}</a>`);
         }
 
         return `
           <article class="glass-card project-card reveal visible">
             <div class="project-thumb">
-              ${proj.isDemoConcept !== false ? `<span class="demo-badge">${escapeHtml(t.demoLabel)}</span>` : ""}
+              <span class="demo-badge">${escapeHtml(proj.isDemoConcept !== false ? t.demoLabel : t.liveLabel)}</span>
               ${imgUrl
                 ? `<img src="${escapeHtml(imgUrl)}" alt="${escapeHtml(title)}" loading="lazy" width="1600" height="900" data-fallback data-title="${escapeHtml(title)}" data-cat="${escapeHtml(catLabel)}" />`
                 : `<div class="project-fallback">
@@ -3016,7 +3007,7 @@
       
       const certFallbackHtml = `
         <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%; height: 100%; text-align: center; padding: 24px; background: radial-gradient(circle at 50% 50%, rgba(var(--accent-rgb), 0.15), transparent);">
-          <div style="font-size: 2.8rem; margin-bottom: 12px; filter: drop-shadow(0 0 12px rgba(56,189,248,0.4));"></div>
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--accent-cyan)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin-bottom: 12px;"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>
           <div style="font-weight: 800; font-size: 1.1rem; font-family: var(--font-heading); color: var(--text-primary); margin-bottom: 6px;">${escapeHtml(titleText)}</div>
           <div style="font-size: 0.8rem; color: var(--accent-cyan); text-transform: uppercase; letter-spacing: 0.05em;">${currentLang === "id" ? "Dokumen tersedia" : "Document available"}</div>
         </div>
@@ -3095,7 +3086,7 @@
       const catLabel = currentLang === "id" ? (proj.categoryLabel_id || proj.category) : (proj.categoryLabel_en || proj.category);
       const imgUrl = resolveImageUrl(proj.image);
 
-      document.getElementById("modal-category").textContent = `${escapeHtml(catLabel)} ${proj.isDemoConcept !== false ? "• " + t.demoLabel : ""}`;
+      document.getElementById("modal-category").textContent = catLabel + (proj.isDemoConcept !== false ? " • " + t.demoLabel : "");
       document.getElementById("modal-title").textContent = title;
       document.getElementById("modal-desc").textContent = desc;
 
@@ -3106,7 +3097,7 @@
         mediaBox.innerHTML = `
           <div class="project-fallback" style="height: 220px;">
             <strong style="font-family: var(--font-heading); font-size: 1.3rem;">${escapeHtml(title)}</strong>
-            <span style="color: var(--accent-cyan); margin-top: 8px;">${escapeHtml(t.demoLabel)}</span>
+            <span style="color: var(--accent-cyan); margin-top: 8px;">${escapeHtml(catLabel)}</span>
           </div>
         `;
       }
@@ -3128,7 +3119,7 @@
       if (!isPlaceholderLink(proj.videoUrl)) {
         links.push(`<a href="${safeHref(proj.videoUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">${escapeHtml(t.btnVideo)}</a>`);
       }
-      if (!isPlaceholderLink(proj.image)) {
+      if (!isPlaceholderLink(proj.image) && extractGoogleDriveFileId(proj.image)) {
         links.push(`<a href="${safeHref(proj.image)}" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Google Drive</a>`);
       }
       document.getElementById("modal-links").innerHTML = links.join("");
